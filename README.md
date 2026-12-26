@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Muhammad Dzaky Syamhaidar, Software Engineer and AI Engineer"/>
+  <img src="github.png" width="100%" alt="Muhammad Dzaky Syamhaidar"/>
 </p>
 
 <p align="center">
