@@ -1,100 +1,33 @@
+<p align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="85%" alt="Coding animation"/>
+</p>
 <h1 align="center">Hi, I'm Muhammad Dzaky Syamhaidar</h1>
-
 <p align="center">
-  <b>Software Engineer • AI Engineer • Data Analyst</b>
+  <b>Data Science • AI Engineering • Software Engineering</b>
 </p>
-
 <p align="center">
-  Informatics Student at <b>Universitas Gunadarma</b>, Jakarta
+  Undergraduate Student at <b>Gunadarma University</b>
 </p>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&center=true&vCenter=true&width=700&color=CE261E&lines=Building+AI+powered+applications;Developing+clean+and+reliable+software;Turning+data+into+useful+decisions" alt="What I do"/>
+  I am interested in building intelligent software systems, working with data, developing machine learning solutions, and creating reliable applications that solve real-world problems.
 </p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammaddzakysyamhaidar/">LinkedIn</a> •
-  <a href="mailto:mdzakysyam1204@gmail.com">Email</a> •
-  <a href="https://time.is/Jakarta">My local time</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&center=true&vCenter=true&width=900&color=2563EB&lines=Exploring+Data+Science+and+Machine+Learning;Building+AI-powered+applications;Developing+clean+and+scalable+software;Working+with+Python%2C+Go%2C+MySQL%2C+and+APIs;Turning+data+and+ideas+into+real+products" alt="Typing SVG" />
 </p>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dzakysyam&color=ce261e&style=flat-square&label=Profile+views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=dzakysyaam&color=2563eb&style=flat-square" alt="Profile Views"/>
 </p>
-
 ---
-
 ## About Me
-
-I build software and machine learning systems, from data processing and model evaluation to APIs and databases.
-
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Developer animation"/>
+I am an undergraduate student at **Gunadarma University** with a strong interest in **Data Science, AI Engineering, and Software Engineering**.
+My current focus is learning how to build intelligent and reliable systems by combining software development, data processing, machine learning, API development, and database design. I enjoy exploring how data and AI can be used to support better decision-making and create practical digital products.
 ```txt
 Current Focus:
-- Machine learning for risk mitigation
-- Real-time data processing and dashboards
+- Data Science fundamentals
+- Machine Learning and AI Engineering
+- Python for data and AI workflows
 - Backend API development
-- Database design
-```
-
-## Explore
-
-<details>
-<summary><b>Tech Stack</b></summary>
-<br>
-
-| Area | Tools |
-|:--|:--|
-| Languages | Python, Go, SQL, Java, JavaScript, TypeScript |
-| AI and data | TensorFlow, scikit-learn, Pandas, NumPy, Streamlit |
-| Backend | REST API, Flask, JWT, MySQL, PostgreSQL, Docker |
-| IoT | ESP32-S3, MQTT |
-</details>
-
-<details>
-<summary><b>Experience</b></summary>
-<br>
-
-| Period | Role | Organisation |
-|:--|:--|:--|
-| 2026 | Software Engineer and Data Automation Intern | Ministry of Finance of the Republic of Indonesia |
-| 2026 | AI Engineer Learning Path | Pijak x IBM SkillsBuild |
-| 2025 to 2026 | Backend Developer Intern | StudentsxCEOs International Summit |
-| 2024 to present | Computer Lab Assistant | Lepkom Universitas Gunadarma |
-</details>
-
-<details>
-<summary><b>Projects</b></summary>
-<br>
-
-- **PETRUG**, early warning for oil pipeline integrity risk
-- **SiaGas**, real-time gas leak detection with IoT and AI
-- [**Humanis Insight**](https://github.com/dzakysyam/Humanis-Insight-2026-2027), single sign-on for a vocational school
-- [**Bank Fraud Detection**](https://github.com/dzakysyam/Bank-Fraud-Detection-with-Unsupervised-and-Supervised-Learning), unsupervised and supervised learning
-- [**MaDi**](https://github.com/dzakysyam/MaDi-Mahasiswa_Disabilitas-), accessible campus announcements
-</details>
-
-<details>
-<summary><b>Achievements</b></summary>
-<br>
-
-- National Finalist, PIMNAS 38
-- 2nd Place, Capture The Flag, Cyber Community Universitas Gunadarma
-- Interview Stage, IOC Digital Hackathon, SKK Migas
-- Adaro Foundation Scholarship
-</details>
-
-## Activity Tracker
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dzakysyam&bg_color=ffffff&color=121212&line=ce261e&point=121212&hide_border=true" width="100%" alt="Contribution activity"/>
-</p>
-
-## Take a Break
-
-<p align="center">
-  <a href="https://www.google.com/fbx?fbx=snake_arcade"><b>▶ Play Snake</b></a>
-</p>
-
----
-
-<p align="center">Open to opportunities in AI engineering and software development</p>
+- Database design with MySQL
+- Software engineering best practices
+- Building real-world full-stack and AI-powered applications
