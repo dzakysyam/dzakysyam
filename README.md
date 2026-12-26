@@ -18,7 +18,7 @@
   <img src="https://komarev.com/ghpvc/?username=dzakysyaam&color=2563eb&style=flat-square" alt="Profile Views"/>
 </p>
 ---
-## About Me
+# About Me
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Developer animation"/>
 I am an undergraduate student at **Gunadarma University** with a strong interest in **Data Science, AI Engineering, and Software Engineering**.
 My current focus is learning how to build intelligent and reliable systems by combining software development, data processing, machine learning, API development, and database design. I enjoy exploring how data and AI can be used to support better decision-making and create practical digital products.
